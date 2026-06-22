@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_source">
+    <sys_report_source action="INSERT_OR_UPDATE">
+        <description/>
+        <display>Network Requests by Type (Network request)</display>
+        <filter/>
+        <name>Network Requests by Type</name>
+        <sys_class_name>sys_report_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 05:38:20</sys_created_on>
+        <sys_id>d85d7a7e832d43504831fcc6feaad365</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Network Requests by Type (Network request)</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1877515_anrm">c6c16cde83e90f104831fcc6feaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Network Request Management">c6c16cde83e90f104831fcc6feaad38f</sys_scope>
+        <sys_update_name>sys_report_source_d85d7a7e832d43504831fcc6feaad365</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 05:38:20</sys_updated_on>
+        <table>x_1877515_automa_0_network_request</table>
+    </sys_report_source>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1877515_anrm.x_yourco_anrm.network_approver" name="x_1877515_anrm.x_yourco_anrm.network_approver">4ef9ee3e83a943504831fcc6feaad380</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 04:12:46</sys_created_on>
+        <sys_id>3b0aa27e83a943504831fcc6feaad3e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>4ef9ee3e83a943504831fcc6feaad380</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1877515_anrm">c6c16cde83e90f104831fcc6feaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Network Request Management">c6c16cde83e90f104831fcc6feaad38f</sys_scope>
+        <sys_update_name>sys_embedded_help_role_3b0aa27e83a943504831fcc6feaad3e0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 04:12:46</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

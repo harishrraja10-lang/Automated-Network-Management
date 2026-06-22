@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Users with this role can approve network requests and manage network assets.</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>7Hre8k8RmTAaGGI9iDNSaOmbIHG2B9SGGn2HuenO954=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1877515_anrm.approver</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>approver</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 05:04:01</sys_created_on>
+        <sys_id>ef62a052832d0f104831fcc6feaad3ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1877515_anrm.approver</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1877515_anrm">c6c16cde83e90f104831fcc6feaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Network Request Management">c6c16cde83e90f104831fcc6feaad38f</sys_scope>
+        <sys_update_name>sys_user_role_ef62a052832d0f104831fcc6feaad3ce</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 05:04:01</sys_updated_on>
+    </sys_user_role>
+</record_update>

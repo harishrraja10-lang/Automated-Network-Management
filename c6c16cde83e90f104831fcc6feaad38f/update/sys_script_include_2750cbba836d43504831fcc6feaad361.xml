@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1877515_anrm.NetworkRequestHelper</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>NetworkRequestHelper</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var NetworkRequestHelper = Class.create();
+NetworkRequestHelper.prototype = {
+    initialize: function() {},
+    
+    getMyRequests: function(userID) {
+        var results = [];
+        var gr = new GlideRecord('x_1877515_automa_0_network_request');
+        gr.addQuery('requested_for', userID);
+        gr.orderByDesc('sys_created_on');
+        gr.setLimit(5);
+        gr.query();
+        while (gr.next()) {
+            results.push({
+                number: gr.getValue('number'),
+                type: gr.getDisplayValue('request_type'),
+                status: gr.getDisplayValue('approval_status'),
+                zone: gr.getDisplayValue('network_zone')
+            });
+        }
+        return results;
+    },
+    type: 'NetworkRequestHelper'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 05:50:49</sys_created_on>
+        <sys_id>2750cbba836d43504831fcc6feaad361</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>NetworkRequestHelper</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1877515_anrm">c6c16cde83e90f104831fcc6feaad38f</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Automated Network Request Management">c6c16cde83e90f104831fcc6feaad38f</sys_scope>
+        <sys_update_name>sys_script_include_2750cbba836d43504831fcc6feaad361</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 05:50:49</sys_updated_on>
+    </sys_script_include>
+</record_update>

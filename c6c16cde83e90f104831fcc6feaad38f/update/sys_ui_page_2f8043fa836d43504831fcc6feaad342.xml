@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="INSERT_OR_UPDATE">
+        <category>general</category>
+        <client_script/>
+        <description/>
+        <direct>false</direct>
+        <endpoint>x_1877515_anrm_network_request_status.do</endpoint>
+        <html><![CDATA[<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">
+<h1>My Network Request Status</h1>
+<g:evaluate>
+var helper = new NetworkRequestHelper();
+var requests = helper.getMyRequests(gs.getUserID());
+</g:evaluate>
+<table border="1" cellpadding="5">
+  <tr>
+    <th>Number</th>
+    <th>Type</th>
+    <th>Status</th>
+    <th>Zone</th>
+  </tr>
+  <j:forEach items="${requests}" var="req">
+  <tr>
+    <td>${req.number}</td>
+    <td>${req.type}</td>
+    <td>${req.status}</td>
+    <td>${req.zone}</td>
+  </tr>
+  </j:forEach>
+</table>
+</j:jelly>]]></html>
+        <name>network_request_status</name>
+        <processing_script/>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 05:52:35</sys_created_on>
+        <sys_id>2f8043fa836d43504831fcc6feaad342</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>network_request_status</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1877515_anrm">c6c16cde83e90f104831fcc6feaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Network Request Management">c6c16cde83e90f104831fcc6feaad38f</sys_scope>
+        <sys_update_name>sys_ui_page_2f8043fa836d43504831fcc6feaad342</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 05:52:35</sys_updated_on>
+    </sys_ui_page>
+</record_update>

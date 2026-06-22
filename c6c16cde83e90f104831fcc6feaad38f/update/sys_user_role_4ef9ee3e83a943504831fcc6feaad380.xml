@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Can approve/reject network requests</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>f9fJx4XR1RK6+ZYu3qli5nzinCiPWmOIPiUqDbYjG3I=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1877515_anrm.x_yourco_anrm.network_approver</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>x_yourco_anrm.network_approver</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 04:12:46</sys_created_on>
+        <sys_id>4ef9ee3e83a943504831fcc6feaad380</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1877515_anrm.x_yourco_anrm.network_approver</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1877515_anrm">c6c16cde83e90f104831fcc6feaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Network Request Management">c6c16cde83e90f104831fcc6feaad38f</sys_scope>
+        <sys_update_name>sys_user_role_4ef9ee3e83a943504831fcc6feaad380</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 04:12:46</sys_updated_on>
+    </sys_user_role>
+</record_update>
